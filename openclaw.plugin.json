@@ -1,0 +1,13 @@
+{
+  "id": "xtrac-team-roster",
+  "name": "xTrac Team Roster",
+  "version": "1.0.0",
+  "description": "Injects the live team roster (agent ids + display names) into every agent's pre-prompt at session start so delegation calls (`sessions_spawn`) always have valid `agentId` values — no call to `agents_list` required. Reads from openclaw.config.agents.list so the roster stays fresh whenever an agent is added/removed (gateway reload keeps the plugin's config snapshot current).",
+  "upstreamReady": true,
+  "relocationNotes": "Zero imports. Uses only before_agent_start hook + api.config.agents.list (both upstream primitives). Ready to publish to ClawHub as a standalone plugin. Track 3 audit verified 2026-04-16.",
+  "configSchema": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "xtrac-plugin-team-roster",
+  "version": "1.0.0",
+  "description": "Injects the live team roster (agent ids + display names) into every agent's pre-prompt at session start so delegation calls (`sessions_spawn`) always have valid `agentId` values — no call to `agents_list` required. Reads from openclaw.config.agents.list so the roster stays fresh whenever an agent is added/removed (gateway reload keeps the plugin's config snapshot current).",
+  "type": "module",
+  "files": [
+    "index.ts",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anilsworld/xtrac-plugin-team-roster.git"
+  },
+  "license": "UNLICENSED"
+}
